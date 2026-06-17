@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Checklist toàn tập hướng dẫn kiểm tra laptop cũ từ A-Z. Bí kíp test ngoại hình, màn hình, bàn phím, pin và cách soi ổ cứng SSD để phát hiện hàng trâu cày.">
+    <title data-i18n="page_title">Checklist Mua Laptop Cũ</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f1f5f9; }
+        input:checked + span { text-decoration: line-through; color: #94a3b8; transition: all 0.3s ease; }
+        input:not(:checked) + span { transition: all 0.3s ease; }
+        input[type="checkbox"] { accent-color: #4f46e5; cursor: pointer; }
+    </style>
+</head>
+<body class="text-slate-800 antialiased pb-24 relative">
+
+    <!-- Header & Ngôn ngữ -->
+    <div class="bg-indigo-600 text-white py-12 px-4 shadow-lg mb-8 relative">
+        <!-- Nút đổi ngôn ngữ -->
+        <div class="absolute top-4 right-4 flex items-center bg-indigo-800 rounded-full p-1 cursor-pointer" onclick="toggleLanguage()">
+            <div id="btn-vi" class="px-3 py-1 rounded-full text-sm font-bold bg-white text-indigo-800 transition">🇻🇳 VN</div>
+            <div id="btn-en" class="px-3 py-1 rounded-full text-sm font-bold text-indigo-200 transition">en EN</div>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center mt-4">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4" data-i18n="header_title"><i class="fas fa-laptop-code mr-3"></i>Checklist Mua Laptop Cũ</h1>
+            <p class="text-indigo-100 text-lg" data-i18n="header_desc">Trang bị tận răng - Chống bị "lùa gà" - Tự tin chốt máy</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="max-w-4xl mx-auto px-4 space-y-6">
+
+        <!-- Phần 1 -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+            <div class="bg-slate-50 px-6 py-4 border-b border-slate-100 flex items-center">
+                <div class="bg-indigo-100 text-indigo-600 rounded-lg p-2 mr-4"><i class="fas fa-search text-xl"></i></div>
+                <h2 class="text-xl font-bold text-slate-800" data-i18n="part1_title">Phần 1: Ngoại hình & Linh kiện bên trong</h2>
+            </div>
+            <div class="p-6 space-y-4">
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part1_1"><b>Vỏ máy:</b> Quan sát tổng thể xem có vết trầy xước sâu, móp méo, nứt vỡ ở các góc cạnh hay không. Cảnh giác nếu vỏ máy quá mới so với tuổi đời thực.</span>
+                </label>
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part1_2"><b>Cổng kết nối:</b> Cắm thử toàn bộ các cổng (USB, jack tai nghe 3.5mm, HDMI, LAN, cổng sạc...) để đảm bảo không bị liệt hay chập chờn.</span>
+                </label>
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part1_3"><b>Kiểm tra nội thất:</b> Yêu cầu người bán mở nắp đáy (mặt D) để xem trực tiếp mainboard. Quan sát xem có dấu hiệu câu dây, dính nước, hay ống đồng bị móp méo/han gỉ không.</span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Phần 2 -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+            <div class="bg-slate-50 px-6 py-4 border-b border-slate-100 flex items-center">
+                <div class="bg-indigo-100 text-indigo-600 rounded-lg p-2 mr-4"><i class="fas fa-cogs text-xl"></i></div>
+                <h2 class="text-xl font-bold text-slate-800" data-i18n="part2_title">Phần 2: Thông số hệ thống & Bảo hành</h2>
+            </div>
+            <div class="p-6 space-y-4">
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part2_1"><b>Kiểm tra BIOS:</b> Khởi động máy, vào BIOS đối chiếu các thông số: CPU, RAM, Ổ cứng xem có khớp với cấu hình rao bán không.</span>
+                </label>
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part2_2"><b>Check Serial Number:</b> Lấy Serial trong BIOS hoặc dưới đáy máy. <br><a href="https://www.asus.com/vn/support/warranty-status-inquiry/" target="_blank" class="text-blue-500 hover:underline mt-1 inline-block"><i class="fas fa-external-link-alt mr-1"></i> Link Check Bảo Hành Asus (Ví dụ)</a></span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Phần 3 -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+            <div class="bg-slate-50 px-6 py-4 border-b border-slate-100 flex items-center">
+                <div class="bg-indigo-100 text-indigo-600 rounded-lg p-2 mr-4"><i class="fas fa-keyboard text-xl"></i></div>
+                <h2 class="text-xl font-bold text-slate-800" data-i18n="part3_title">Phần 3: Các tính năng cơ bản</h2>
+            </div>
+            <div class="p-6 space-y-4">
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part3_1"><b>Bàn phím:</b> Google "Keyboard test" hoặc mở <code>KeyboardTest 4.0</code>. Gõ lướt qua toàn bộ phím.</span>
+                </label>
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part3_2"><b>Loa:</b> Click phải biểu tượng Loa -> Sounds -> Playback -> Advanced -> Test. Phải kêu to, rõ, không rè.</span>
+                </label>
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part3_3"><b>Camera & Micro:</b> Mở app Camera của Windows soi độ nét. Mở Voice Recorder thu âm vài câu xem mic có rõ không.</span>
+                </label>
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part3_4"><b>Bảo mật:</b> Test cảm biến vân tay / Face ID (Nếu máy có).</span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Phần 4 -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
+            <div class="bg-slate-50 px-6 py-4 border-b border-slate-100 flex items-center">
+                <div class="bg-indigo-100 text-indigo-600 rounded-lg p-2 mr-4"><i class="fas fa-tv text-xl"></i></div>
+                <h2 class="text-xl font-bold text-slate-800" data-i18n="part4_title">Phần 4: Màn hình & Pin</h2>
+            </div>
+            <div class="p-6 space-y-4">
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part4_1"><b>Test Màn hình:</b> Chuyển màu đơn sắc, soi điểm chết, sọc, hở sáng.<br><a href="https://displaytech.org/en/tests/dead.pixel.htm" target="_blank" class="text-blue-500 hover:underline mt-1 inline-block"><i class="fas fa-external-link-alt mr-1"></i> Mở Web Test Dead Pixel</a></span>
+                </label>
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part4_2"><b>Test Pin:</b> Mở CMD (Command Prompt), nhập: <br><code class="bg-slate-100 px-2 py-1 rounded text-red-500 font-mono mt-2 inline-block">powercfg /batteryreport</code><br>Mở file HTML vừa tạo, so sánh <i>Design Capacity</i> và <i>Full Charge Capacity</i> để biết độ chai pin.</span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Phần 5 -->
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition border-l-4 border-l-red-500">
+            <div class="bg-red-50 px-6 py-4 border-b border-red-100 flex items-center">
+                <div class="bg-red-100 text-red-600 rounded-lg p-2 mr-4"><i class="fas fa-hdd text-xl"></i></div>
+                <h2 class="text-xl font-bold text-slate-800" data-i18n="part5_title">Phần 5: Kiểm tra Ổ cứng (Bắt Hàng Trâu Cày)</h2>
+            </div>
+            <div class="p-6 space-y-4">
+                <p class="text-sm text-red-600 bg-red-100 px-3 py-2 rounded-lg font-semibold" data-i18n="part5_note"><i class="fas fa-exclamation-triangle mr-1"></i> Cần USB chứa: CrystalDiskInfo, Hard Disk Sentinel</p>
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part5_1"><b>Hard Disk Sentinel:</b> Sức khỏe (Health) phải là 100% (Excellent).</span>
+                </label>
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part5_2"><b>CrystalDiskInfo:</b> Health Status bắt buộc phải là <b>Good</b>. Nếu Bad/Caution -> Không mua!</span>
+                </label>
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part5_3"><b>Thông số hao mòn:</b><br>- Power On Hours (Số giờ hoạt động): <b>< 3.000 giờ</b><br>- Total Host Writes (Lượng dữ liệu đã ghi): <b>< 15 TB</b></span>
+                </label>
+                <label class="flex items-start cursor-pointer group">
+                    <input type="checkbox" class="check-item mt-1 w-5 h-5 rounded border-gray-300">
+                    <span class="ml-4 text-md leading-relaxed group-hover:text-indigo-600" data-i18n="part5_4"><b>Stress test:</b> Copy file nặng (50-100GB). Theo dõi Task Manager và CrystalDiskInfo. Máy không đơ, nhiệt độ SSD <b>dưới 60°C</b> là chuẩn.</span>
+                </label>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Thanh Progress nổi ở dưới cùng -->
+    <div class="fixed bottom-0 left-0 w-full bg-white shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] border-t border-slate-200 p-4 z-50">
+        <div class="max-w-4xl mx-auto flex items-center justify-between">
+            <div class="font-bold text-slate-700" id="progress-text">Tiến độ test máy: 0 / 14</div>
+            <div class="w-1/2 bg-gray-200 rounded-full h-4 mx-4">
+                <div class="bg-indigo-600 h-4 rounded-full transition-all duration-500 ease-out" id="progress-bar" style="width: 0%"></div>
+            </div>
+            <button onclick="resetChecklist()" class="text-sm bg-slate-100 hover:bg-slate-200 text-slate-600 px-4 py-2 rounded-lg transition font-semibold" id="btn-reset">Làm mới</button>
+        </div>
+    </div>
+
+    <!-- JavaScript Data & Logic -->
+    <script>
+        // Dữ liệu ngôn ngữ
+        const translations = {
+            vi: {
+                page_title: "Checklist Mua Laptop Cũ",
+                header_title: '<i class="fas fa-laptop-code mr-3"></i>Checklist Mua Laptop Cũ',
+                header_desc: 'Trang bị tận răng - Chống bị "lùa gà" - Tự tin chốt máy',
+                part1_title: "Phần 1: Ngoại hình & Linh kiện bên trong",
+                part1_1: "<b>Vỏ máy:</b> Quan sát tổng thể xem có vết trầy xước sâu, móp méo, nứt vỡ ở các góc cạnh hay không. Cảnh giác nếu vỏ máy quá mới so với tuổi đời thực.",
+                part1_2: "<b>Cổng kết nối:</b> Cắm thử toàn bộ các cổng (USB, jack tai nghe 3.5mm, HDMI, LAN, cổng sạc...) để đảm bảo không bị liệt hay chập chờn.",
+                part1_3: "<b>Kiểm tra nội thất:</b> Yêu cầu người bán mở nắp đáy (mặt D) để xem trực tiếp mainboard. Quan sát xem có dấu hiệu câu dây, dính nước, hay ống đồng bị móp méo/han gỉ không.",
+                part2_title: "Phần 2: Thông số hệ thống & Bảo hành",
+                part2_1: "<b>Kiểm tra BIOS:</b> Khởi động máy, vào BIOS đối chiếu các thông số: CPU, RAM, Ổ cứng xem có khớp với cấu hình rao bán không.",
+                part2_2: '<b>Check Serial Number:</b> Lấy Serial trong BIOS hoặc dưới đáy máy. <br><a href="https://www.asus.com/vn/support/warranty-status-inquiry/" target="_blank" class="text-blue-500 hover:underline mt-1 inline-block"><i class="fas fa-external-link-alt mr-1"></i> Link Check Bảo Hành Asus (Ví dụ)</a>',
+                part3_title: "Phần 3: Các tính năng cơ bản",
+                part3_1: '<b>Bàn phím:</b> Google "Keyboard test" hoặc mở <code>KeyboardTest 4.0</code>. Gõ lướt qua toàn bộ phím.',
+                part3_2: "<b>Loa:</b> Click phải biểu tượng Loa -> Sounds -> Playback -> Advanced -> Test. Phải kêu to, rõ, không rè.",
+                part3_3: "<b>Camera & Micro:</b> Mở app Camera của Windows soi độ nét. Mở Voice Recorder thu âm vài câu xem mic có rõ không.",
+                part3_4: "<b>Bảo mật:</b> Test cảm biến vân tay / Face ID (Nếu máy có).",
+                part4_title: "Phần 4: Màn hình & Pin",
+                part4_1: '<b>Test Màn hình:</b> Chuyển màu đơn sắc, soi điểm chết, sọc, hở sáng.<br><a href="https://displaytech.org/en/tests/dead.pixel.htm" target="_blank" class="text-blue-500 hover:underline mt-1 inline-block"><i class="fas fa-external-link-alt mr-1"></i> Mở Web Test Dead Pixel</a>',
+                part4_2: '<b>Test Pin:</b> Mở CMD (Command Prompt), nhập: <br><code class="bg-slate-100 px-2 py-1 rounded text-red-500 font-mono mt-2 inline-block">powercfg /batteryreport</code><br>Mở file HTML vừa tạo, so sánh <i>Design Capacity</i> và <i>Full Charge Capacity</i> để biết độ chai pin.',
+                part5_title: "Phần 5: Kiểm tra Ổ cứng (Bắt Hàng Trâu Cày)",
+                part5_note: '<i class="fas fa-exclamation-triangle mr-1"></i> Cần USB chứa: CrystalDiskInfo, Hard Disk Sentinel',
+                part5_1: "<b>Hard Disk Sentinel:</b> Sức khỏe (Health) phải là 100% (Excellent).",
+                part5_2: "<b>CrystalDiskInfo:</b> Health Status bắt buộc phải là <b>Good</b>. Nếu Bad/Caution -> Không mua!",
+                part5_3: "<b>Thông số hao mòn:</b><br>- Power On Hours (Số giờ hoạt động): <b>< 3.000 giờ</b><br>- Total Host Writes (Lượng dữ liệu đã ghi): <b>< 15 TB</b>",
+                part5_4: "<b>Stress test:</b> Copy file nặng (50-100GB). Theo dõi Task Manager và CrystalDiskInfo. Máy không đơ, nhiệt độ SSD <b>dưới 60°C</b> là chuẩn.",
+                progress_text: "Tiến độ test máy: ",
+                btn_reset: "Làm mới"
+            },
+            en: {
+                page_title: "Used Laptop Buying Checklist",
+                header_title: '<i class="fas fa-laptop-code mr-3"></i>Used Laptop Checklist',
+                header_desc: 'Fully equipped - Avoid being scammed - Buy with confidence',
+                part1_title: "Part 1: Appearance & Internal Components",
+                part1_1: "<b>Chassis:</b> Check overall for deep scratches, dents, or cracks. Be wary if the casing looks suspiciously new for its age.",
+                part1_2: "<b>Ports:</b> Test all ports (USB, 3.5mm jack, HDMI, LAN, charger...) to ensure they are fully functional and not loose.",
+                part1_3: "<b>Internals:</b> Ask to open the bottom cover (if possible). Look for signs of soldering, water damage, or rusted/dented cooling pipes.",
+                part2_title: "Part 2: System Specs & Warranty",
+                part2_1: "<b>BIOS Check:</b> Boot into BIOS to verify if the CPU, RAM, and Storage match the seller's description.",
+                part2_2: '<b>Serial Number:</b> Find the SN in BIOS or on the bottom cover. <br><a href="https://www.asus.com/vn/support/warranty-status-inquiry/" target="_blank" class="text-blue-500 hover:underline mt-1 inline-block"><i class="fas fa-external-link-alt mr-1"></i> Warranty Check Link (e.g., Asus)</a>',
+                part3_title: "Part 3: Basic Features",
+                part3_1: '<b>Keyboard:</b> Google "Keyboard test" or run <code>KeyboardTest 4.0</code>. Press every single key.',
+                part3_2: "<b>Speakers:</b> Right-click Speaker icon -> Sounds -> Playback -> Advanced -> Test. Sound must be loud, clear, without crackling.",
+                part3_3: "<b>Camera & Mic:</b> Open Windows Camera app to check quality. Use Voice Recorder to test the microphone.",
+                part3_4: "<b>Security:</b> Test the fingerprint scanner / Face ID (If available).",
+                part4_title: "Part 4: Display & Battery",
+                part4_1: '<b>Display Test:</b> Use solid color backgrounds to spot dead pixels, lines, or backlight bleeding.<br><a href="https://displaytech.org/en/tests/dead.pixel.htm" target="_blank" class="text-blue-500 hover:underline mt-1 inline-block"><i class="fas fa-external-link-alt mr-1"></i> Open Dead Pixel Test</a>',
+                part4_2: '<b>Battery Test:</b> Open CMD, type: <br><code class="bg-slate-100 px-2 py-1 rounded text-red-500 font-mono mt-2 inline-block">powercfg /batteryreport</code><br>Open the generated HTML file. Compare <i>Design Capacity</i> vs <i>Full Charge Capacity</i> for battery wear.',
+                part5_title: "Part 5: Storage Check (Detect Overworked SSDs)",
+                part5_note: '<i class="fas fa-exclamation-triangle mr-1"></i> Required on USB: CrystalDiskInfo, Hard Disk Sentinel',
+                part5_1: "<b>Hard Disk Sentinel:</b> Health status must be 100% (Excellent).",
+                part5_2: "<b>CrystalDiskInfo:</b> Health Status MUST be <b>Good</b>. If Bad/Caution -> Walk away!",
+                part5_3: "<b>Wear & Tear Stats:</b><br>- Power On Hours: <b>< 3,000 hours</b><br>- Total Host Writes: <b>< 15 TB</b>",
+                part5_4: "<b>Stress test:</b> Copy a large file (50-100GB). Monitor Task Manager and CrystalDiskInfo. No freezing, SSD temp must stay <b>under 60°C</b>.",
+                progress_text: "Progress: ",
+                btn_reset: "Reset"
+            }
+        };
+
+        let currentLang = 'vi';
+        const checkboxes = document.querySelectorAll('.check-item');
+        const progressBar = document.getElementById('progress-bar');
+        const progressText = document.getElementById('progress-text');
+        const btnReset = document.getElementById('btn-reset');
+
+        // Hàm đổi ngôn ngữ
+        function toggleLanguage() {
+            currentLang = currentLang === 'vi' ? 'en' : 'vi';
+            
+            // Đổi giao diện nút Toggle
+            if(currentLang === 'vi') {
+                document.getElementById('btn-vi').className = "px-3 py-1 rounded-full text-sm font-bold bg-white text-indigo-800 transition shadow-sm";
+                document.getElementById('btn-en').className = "px-3 py-1 rounded-full text-sm font-bold text-indigo-200 transition";
+            } else {
+                document.getElementById('btn-en').className = "px-3 py-1 rounded-full text-sm font-bold bg-white text-indigo-800 transition shadow-sm";
+                document.getElementById('btn-vi').className = "px-3 py-1 rounded-full text-sm font-bold text-indigo-200 transition";
+            }
+
+            // Thay đổi text (DOM)
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if(translations[currentLang][key]) {
+                    el.innerHTML = translations[currentLang][key];
+                }
+            });
+            
+            btnReset.innerText = translations[currentLang].btn_reset;
+            updateProgress(); // Cập nhật lại dòng chữ text progress bar
+        }
+
+        // Logic thanh Progress
+        function updateProgress() {
+            const total = checkboxes.length;
+            const checked = document.querySelectorAll('.check-item:checked').length;
+            const percentage = Math.round((checked / total) * 100);
+            const textPrefix = translations[currentLang].progress_text;
+            
+            progressBar.style.width = percentage + '%';
+            progressText.innerHTML = `${textPrefix} <span class="${checked === total ? 'text-green-600 font-extrabold' : 'text-indigo-600'}">${checked} / ${total}</span> (${percentage}%)`;
+            
+            if (checked === total) {
+                progressBar.classList.remove('bg-indigo-600');
+                progressBar.classList.add('bg-green-500');
+            } else {
+                progressBar.classList.add('bg-indigo-600');
+                progressBar.classList.remove('bg-green-500');
+            }
+        }
+
+        function resetChecklist() {
+            checkboxes.forEach(cb => cb.checked = false);
+            updateProgress();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        checkboxes.forEach(cb => {
+            cb.addEventListener('change', updateProgress);
+        });
+
+        // Khởi tạo ban đầu
+        updateProgress();
+    </script>
+</body>
+</html>
